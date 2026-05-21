@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+<body class="light">
+
+  <!-- Status Header -->
+  <div id="status_header">
+    <p>Total Number of Pairs <span id="stat_total">0</span></p>
+    <p>Number of Matches <span id="stat_matched">0</span></p>
+    <p>Number of pair left <span id="stat_remaining">0</span></p>
+    <p>Number of Clicks <span id="stat_clicks">0</span></p>
+    <div class="timer-box">
+      <p>Time Remaining: <span id="stat_timer">0</span>s</p>
+    </div>
+  </div>
+
+  <!-- Loading -->
+  <p id="loading_msg" style="display:none; text-align:center; font-size:1.2rem; padding:20px;">
+    Loading Pokémon...
+  </p>
+
+  <!-- Game Grid -->
+  <div id="game_grid"></div>
+
+  <!-- Win/Lose Overlay -->
+  <div id="message_overlay" style="display:none;">
+    <div id="message_box">
+      <button id="msg_dismiss">✕</button>
+      <div id="message_icon"></div>
+      <h2 id="message_title"></h2>
+      <p id="message_body"></p>
+      <button id="msg_play_again">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div id="controls">
+
+    <div id="difficulty_group">
+      <label><input type="radio" name="difficulty" value="easy" checked> Easy</label>
+      <label><input type="radio" name="difficulty" value="medium"> Medium</label>
+      <label><input type="radio" name="difficulty" value="hard"> Hard</label>
+    </div>
+
+    <div id="action_group">
+      <button id="reset_btn">Reset</button>
+      <button id="start_btn">Start!</button>
+    </div>
+
+    <div id="extra_group">
+      <button id="theme_btn">Dark Mode</button>
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
